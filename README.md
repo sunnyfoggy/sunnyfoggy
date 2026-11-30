@@ -4,7 +4,7 @@
 
 ${\color{#9E8C74}\textsf{"i believe that good things,"}}$
 
-<img src="https://file.garden/ajEmDVLLZz_x6I1W/ezgif-3bb3746ad52096e7.gif" width="90%">
+<img src="https://file.garden/ajEmDVLLZz_x6I1W/Untitled610_20261130183345.png" width="90%">
 
 ${\color{#9E8C74}\textsf{"only come to those who wait."}}$
 
