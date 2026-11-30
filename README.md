@@ -8,8 +8,8 @@ ${\color{#9E8C74}\textsf{"i believe that good things,"}}$
 
 ${\color{#9E8C74}\textsf{"only come to those who wait."}}$
 
-${\color{#9E8C74}\textsf{art cred ->}}$ https://pin.it/WLEFE5Rgm
+${\color{#9E8C74}\textsf{art cred ->}}$ [🪐](https://pin.it/WLEFE5Rgm)
 
-⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔
+${\color{#9E8C74}\textsf{⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔}}$
 
 ${\color{#9E8C74}\textsf{hey ze!!}}$
