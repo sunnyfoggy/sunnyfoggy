@@ -4,8 +4,12 @@
 
 ${\color{#9E8C74}\textsf{"i believe that good things,"}}$
 
-<img src="https://file.garden/ajEmDVLLZz_x6I1W/ezgif-3bb3746ad52096e7.gif" width="95%">
+<img src="https://file.garden/ajEmDVLLZz_x6I1W/ezgif-3bb3746ad52096e7.gif" width="90%">
 
 ${\color{#9E8C74}\textsf{"only come to those who wait."}}$
+
+${\color{#9E8C74}\textsf{art cred ->}}$ https://pin.it/WLEFE5Rgm
+
+⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔
 
 ${\color{#9E8C74}\textsf{hey ze!!}}$
