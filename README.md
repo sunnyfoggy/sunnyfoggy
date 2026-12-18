@@ -4,6 +4,6 @@
 
 ${\color{#FB7686}\textsf{art cred}}$ [piehiker](https://github.com/piehiker)
 
-<br><p align="center"><img src="https://komarev.com/ghpvc/?username=sunnyfoggy&base=20000&label=✦&base=0&color=742888&style=plastic"> </p>
+<br><p align="center"><img src="https://komarev.com/ghpvc/?username=sunnyfoggy&base=20000&label=✦&base=0&color=CE93B3&style=plastic"> </p>
 
-<img src="https://file.garden/ajEmDVLLZz_x6I1W/Untitled644_20261218222902.png" width="40%"> <img src="https://file.garden/ajEmDVLLZz_x6I1W/Untitled644_20261218222842.png" width="40%">
+<a href="https://sunnyfoggy.straw.page" title="video text"><img src="https://file.garden/ajEmDVLLZz_x6I1W/Untitled644_20261218222842.png" width="50%" height="yyy"></a> <a href="https://file.garden/ajEmDVLLZz_x6I1W/Untitled644_20261218222902.png" title="ata"><img src="https://sunset.atabook.org" width="50%" height="yyy"></a> 
