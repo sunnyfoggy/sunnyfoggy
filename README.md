@@ -1,5 +1,9 @@
 <div align="center"> 
 
+<img src="https://file.garden/ajEmDVLLZz_x6I1W/Untitled626_20261210100154.png" width="100%">
+
+${\color{#FB7686}\textsf{art cred}}$ [piehiker](https://github.com/piehiker)
+
 <br><p align="center"><img src="https://komarev.com/ghpvc/?username=sunnyfoggy&base=20000&label=✦&base=0&color=742888&style=plastic"> </p>
 
-wip
+<img src="https://file.garden/ajEmDVLLZz_x6I1W/Untitled644_20261218222902.png" width="40%"> <img src="https://file.garden/ajEmDVLLZz_x6I1W/Untitled644_20261218222842.png" width="40%">
