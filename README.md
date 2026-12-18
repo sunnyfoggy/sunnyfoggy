@@ -8,4 +8,4 @@ ${\color{#CE93B3}\textsf{art cred}}$ [piehiker](https://github.com/piehiker)
 
 <a href="https://sunnyfoggy.straw.page" title="video text"><img src="https://file.garden/ajEmDVLLZz_x6I1W/Untitled644_20261218222842.png" width="40%" height="yyy"></a> <a href="https://sunset.atabook.org/" title="video text"><img src="https://file.garden/ajEmDVLLZz_x6I1W/Untitled646.png" width="40%" height="yyy"></a> 
 
-<a href="https://youtu.be/video_id" title="video text"><img src="https://file.garden/ajEmDVLLZz_x6I1W/Untitled649.png" width="40%" height="yyy"></a>
+<a href="https://arab.org/click-to-help/palestine/" title="help palestine"><img src="https://file.garden/ajEmDVLLZz_x6I1W/Untitled649.png" width="40%" height="yyy"></a>
